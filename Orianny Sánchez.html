@@ -1,0 +1,680 @@
+
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio Profesional de Orianny Sánchez - Customer Service, Future Cabin Crew & Senior 2026 at Programa ¡Supérate!">
+  <title>Orianny Sánchez | Editorial Portfolio</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Anton (Condensed Editorial Display), Playfair Display Italic (Refined Editorial Accent), Plus Jakarta Sans (Clean Professional Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital,wght@0,600;1,500;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            amethyst: '#3B235A',
+            lilac: '#8E6CEF',
+            lilacSoft: '#F3EEFF',
+            lilacTint: '#E5DAFF',
+            editorialDark: '#191424',
+          },
+          fontFamily: {
+            display: ['Anton', 'sans-serif'],
+            serifItalic: ['Playfair Display', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Editorial Typography Overlaps & Custom Styling */
+    body {
+      background-color: #FFFFFF;
+      color: #191424;
+      overflow-x: hidden;
+    }
+
+    .editorial-header-wrap {
+      position: relative;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      line-height: 0.9;
+    }
+
+    .editorial-script-overlay {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      transform: rotate(-3deg);
+      text-shadow: 0 4px 20px rgba(255, 255, 255, 0.9);
+    }
+
+    .editorial-script-overlay-dark {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      transform: rotate(-3deg);
+      text-shadow: 0 4px 24px rgba(25, 20, 36, 0.9);
+    }
+
+    /* Subtle Hero Bottom Fade */
+    .hero-lilac-glow {
+      background: linear-gradient(180deg, #FFFFFF 0%, #FFFFFF 68%, #F3EEFF 92%, #E5DAFF 100%);
+    }
+
+    /* Glassmorphism Floating Badges */
+    .glass-pill {
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(142, 108, 239, 0.35);
+      box-shadow: 0 12px 32px rgba(59, 35, 90, 0.12);
+    }
+
+    /* Editorial Portrait Arch / Frame */
+    .portrait-frame {
+      background: linear-gradient(155deg, #F3EEFF 0%, #E5DAFF 48%, #3B235A 100%);
+      box-shadow: 0 25px 50px -12px rgba(59, 35, 90, 0.25);
+    }
+
+    /* Card Hover Micro-interactions */
+    .editorial-card {
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+
+    .editorial-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 22px 44px -10px rgba(59, 35, 90, 0.14);
+      border-color: #8E6CEF;
+    }
+
+    .niche-pill {
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .niche-pill:hover {
+      transform: translateX(4px);
+      background-color: #3B235A;
+      color: #FFFFFF;
+      border-color: #3B235A;
+    }
+
+    .niche-pill-right:hover {
+      transform: translateX(-4px);
+    }
+
+    /* Gradient Divider Ribbon (inspired by magazine bars) */
+    .lilac-ribbon {
+      background: linear-gradient(90deg, #FFFFFF 0%, #E5DAFF 25%, #8E6CEF 50%, #3B235A 75%, #FFFFFF 100%);
+    }
+
+    /* Toast Notification */
+    #toast {
+      transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-lilac selection:text-white">
+
+  <!-- ==================== STICKY EDITORIAL NAVBAR ==================== -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-lilacTint/70">
+    <nav class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between" aria-label="Navegación Principal">
+      <!-- Brand Monogram -->
+      <a href="#inicio" class="flex items-center gap-2 group">
+        <span class="w-8 h-8 rounded-full bg-amethyst text-white font-display tracking-wider text-sm flex items-center justify-center group-hover:bg-lilac transition-colors">
+          OS
+        </span>
+        <span class="font-display text-lg tracking-wider text-amethyst uppercase">
+          ORIANNY<span class="text-lilac">.</span>
+        </span>
+      </a>
+
+      <!-- Desktop Menu -->
+      <ul class="hidden md:flex items-center gap-7 text-xs font-semibold tracking-[0.14em] uppercase text-editorialDark/80">
+        <li><a href="#inicio" class="hover:text-lilac transition-colors">Inicio</a></li>
+        <li><a href="#sobre-mi" class="hover:text-lilac transition-colors">Sobre Mí</a></li>
+        <li><a href="#trayecto" class="hover:text-lilac transition-colors">Trayecto</a></li>
+        <li><a href="#habilidades" class="hover:text-lilac transition-colors">Habilidades</a></li>
+        <li><a href="#credenciales" class="hover:text-lilac transition-colors">Credenciales</a></li>
+      </ul>
+
+      <!-- CTA & Mobile Toggle -->
+      <div class="flex items-center gap-3">
+        <a href="#contacto" class="hidden sm:inline-flex items-center gap-2 bg-amethyst hover:bg-lilac text-white text-xs font-semibold uppercase tracking-[0.12em] px-5 py-2.5 rounded-full transition-all shadow-sm">
+          <span>Contacto</span>
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+        </a>
+
+        <button id="mobile-menu-btn" aria-label="Abrir menú" class="md:hidden p-2 rounded-xl text-amethyst hover:bg-lilacSoft transition-colors">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-lilacTint px-6 py-5 space-y-3">
+      <a href="#inicio" class="block text-xs font-bold uppercase tracking-widest text-amethyst py-1.5">Inicio</a>
+      <a href="#sobre-mi" class="block text-xs font-bold uppercase tracking-widest text-amethyst py-1.5">Sobre Mí</a>
+      <a href="#trayecto" class="block text-xs font-bold uppercase tracking-widest text-amethyst py-1.5">Trayecto</a>
+      <a href="#habilidades" class="block text-xs font-bold uppercase tracking-widest text-amethyst py-1.5">Habilidades</a>
+      <a href="#credenciales" class="block text-xs font-bold uppercase tracking-widest text-amethyst py-1.5">Credenciales</a>
+      <a href="#contacto" class="inline-block mt-2 bg-amethyst text-white text-xs font-bold uppercase tracking-widest px-5 py-2.5 rounded-full">Contacto</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== 1. HERO SECTION (HIGH-FASHION EDITORIAL) ==================== -->
+    <section id="inicio" class="hero-lilac-glow pt-10 pb-20 sm:pt-16 sm:pb-28 px-5 sm:px-8 relative overflow-hidden">
+      <!-- Subtle Decorative Background Ring -->
+      <div class="pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full bg-lilac/10 blur-3xl"></div>
+
+      <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+        <!-- Left Typography Column -->
+        <div class="lg:col-span-7 text-center lg:text-left flex flex-col items-center lg:items-start">
+          <!-- Giant Magazine Display Title + Overlapping Script -->
+          <div class="relative mb-6 select-none">
+            <h1 class="font-display text-[4.5rem] sm:text-[6.5rem] xl:text-[7.5rem] uppercase tracking-tight text-amethyst leading-[0.86]">
+              ORIANNY
+            </h1>
+            <span class="editorial-script-overlay block text-4xl sm:text-6xl xl:text-[4.2rem] text-lilac -mt-4 sm:-mt-7 lg:ml-24">
+              Sánchez
+            </span>
+          </div>
+
+          <!-- Role Subtitle -->
+          <p class="text-xs sm:text-sm font-bold uppercase tracking-[0.2em] text-amethyst/80 mb-5">
+            Servicio al Cliente <span class="text-lilac mx-1.5">•</span> Comunicación en Inglés <span class="text-lilac mx-1.5">•</span> Humanidades
+          </p>
+
+          <!-- Crisp Editorial Pitch -->
+          <p class="text-base sm:text-lg text-editorialDark/75 max-w-xl leading-relaxed mb-8">
+            Egresada del <strong class="text-amethyst font-semibold">Bachillerato en Humanidades</strong>, con dominio comunicativo en <strong class="text-amethyst font-semibold">inglés</strong> y una sólida vocación orientada al <strong class="text-amethyst font-semibold">servicio y atención al cliente</strong>, creando experiencias positivas mediante empatía y profesionalismo.
+          </p>
+
+          <!-- Action Buttons: LinkedIn, GitHub, Contacto -->
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3.5">
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener" class="bg-amethyst hover:bg-lilac text-white font-semibold text-sm px-7 py-3.5 rounded-full shadow-lg shadow-amethyst/20 transition-all hover:-translate-y-0.5 inline-flex items-center gap-2">
+              <span>LinkedIn</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener" class="bg-white hover:bg-lilacSoft text-amethyst border-2 border-amethyst font-semibold text-sm px-7 py-3.5 rounded-full transition-all hover:-translate-y-0.5 inline-flex items-center gap-2">
+              <span>GitHub</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a href="#contacto" class="bg-white hover:bg-lilacSoft text-amethyst border-2 border-amethyst font-semibold text-sm px-7 py-3.5 rounded-full transition-all hover:-translate-y-0.5 inline-flex items-center gap-2">
+              <span>Contacto</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Editorial Portrait & Enfoque Showcase -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative w-72 sm:w-80 md:w-[340px]">
+            <!-- Subtle Minimalist Flight Trajectory Arc & Airplane Silhouette -->
+            <svg class="pointer-events-none hidden sm:block absolute -top-10 -left-14 w-36 h-24 text-lilac/45 z-0" viewBox="0 0 160 100" fill="none" aria-hidden="true">
+              <path d="M12 84 C 36 36, 86 20, 134 24" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 5" stroke-linecap="round"/>
+              <path d="M148 23 L135 18 L138 23 L134 28 Z" fill="currentColor"/>
+            </svg>
+
+            <!-- Main Vertical Editorial Photograph Frame -->
+            <div class="portrait-frame rounded-[2rem] p-3 aspect-[4/5] relative overflow-hidden">
+              <div class="w-full h-full rounded-[1.5rem] bg-lilacSoft relative overflow-hidden border border-white flex flex-col items-center justify-center">
+                <!-- Personal Photo (Reemplaza img/profile.jpg con tu fotografía real) -->
+                <img
+                  src="img/profile.jpg"
+                  alt="Fotografía profesional de Orianny Sánchez"
+                  onerror="this.style.display='none'; document.getElementById('photo-placeholder').classList.remove('hidden');"
+                  class="w-full h-full object-cover object-center"
+                />
+
+                <!-- Aesthetic Editorial Placeholder when img/profile.jpg is not yet added -->
+                <div id="photo-placeholder" class="hidden w-full h-full bg-gradient-to-b from-lilacSoft via-white to-lilacTint/70 flex flex-col items-center justify-center p-6 text-center relative">
+                  <svg class="w-48 h-48 text-lilac/15 absolute -top-8 -right-8" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <circle cx="50" cy="50" r="42" stroke-dasharray="4 4"/>
+                    <circle cx="50" cy="50" r="28"/>
+                  </svg>
+                  <div class="w-24 h-24 rounded-full bg-gradient-to-br from-amethyst to-lilac text-white flex items-center justify-center shadow-xl mb-4 ring-4 ring-white">
+                    <svg class="w-10 h-10" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/>
+                    </svg>
+                  </div>
+                  <span class="font-serifItalic text-2xl text-amethyst font-semibold">Orianny Sánchez</span>
+                  <span class="text-[11px] uppercase tracking-[0.16em] text-lilac font-bold mt-1.5">Espacio para fotografía personal</span>
+                  <span class="text-[11px] text-editorialDark/60 mt-1">(Guardar en img/profile.jpg)</span>
+                </div>
+
+                <!-- Subtle Bottom Gradient Overlay -->
+                <div class="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-amethyst/30 via-transparent to-transparent"></div>
+              </div>
+            </div>
+
+            <!-- Floating Glass Badge "Enfoque" integrated harmoniously with the photo -->
+            <div class="glass-pill absolute -bottom-5 left-1/2 -translate-x-1/2 w-[88%] px-4 py-3 rounded-2xl flex items-center gap-3">
+              <span class="w-9 h-9 rounded-xl bg-amethyst text-white flex items-center justify-center shrink-0">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 16v-2l-8-5V3.5a1.5 1.5 0 00-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/>
+                </svg>
+              </span>
+              <div class="text-left">
+                <p class="text-[10px] font-bold uppercase tracking-[0.16em] text-lilac">Enfoque</p>
+                <p class="text-xs font-bold text-amethyst leading-tight">Servicio al Cliente & Comunicación</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. DARK CONTRAST 'HOLA, SOY ORIANNY' BANNER ==================== -->
+    <section id="sobre-mi" class="py-12 sm:py-16 px-4 sm:px-8">
+      <div class="max-w-5xl mx-auto bg-editorialDark rounded-[2.25rem] p-7 sm:p-12 lg:p-16 text-white shadow-2xl relative overflow-hidden">
+        <!-- Ambient Lilac Glow inside Dark Block -->
+        <div class="pointer-events-none absolute -bottom-32 -left-24 w-96 h-96 rounded-full bg-lilac/20 blur-3xl"></div>
+        <div class="pointer-events-none absolute top-0 right-0 w-72 h-72 rounded-full bg-amethyst/40 blur-3xl"></div>
+
+        <div class="relative z-10 max-w-3xl mx-auto">
+          <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-lilac mb-3">
+            Sobre Mí · Who I Am
+          </span>
+          <h2 class="font-display text-4xl sm:text-5xl uppercase tracking-wide text-white mb-6">
+            Hola, soy <span class="font-serifItalic normal-case text-lilac font-normal">Orianny</span>
+          </h2>
+
+          <div class="space-y-4 text-white/85 text-base sm:text-lg leading-relaxed mb-8">
+            <p>
+              Me apasiona conectar con las personas y encontrar soluciones ágiles y empáticas a sus necesidades. Soy una persona proactiva, comunicativa y adaptable, con un marcado interés en el <strong class="text-white font-semibold">servicio al cliente de alto nivel</strong>.
+            </p>
+            <p>
+              Me destaco por mi facilidad para generar confianza, mi liderazgo colaborativo y mi capacidad para trabajar en equipo bajo presión. Disfruto aprender continuamente, conocer nuevas culturas y desarrollar competencias que impulsen mi crecimiento profesional.
+            </p>
+            <div class="p-4 rounded-2xl bg-white/5 border border-lilac/30 flex items-start gap-3.5">
+              <span class="w-8 h-8 rounded-lg bg-lilac text-white flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              </span>
+              <p class="text-sm sm:text-base text-white/90">
+                <strong class="text-lilac uppercase tracking-wider text-xs block mb-0.5">Mi Meta Profesional</strong>
+                Crecer profesionalmente en el área de servicio al cliente y aviación como Tripulante de Cabina, combinando calidez humana, seguridad y excelencia.
+              </p>
+            </div>
+          </div>
+
+          <!-- 3 Bold Editorial KPI Stats -->
+          <div class="grid grid-cols-3 gap-4 pt-7 border-t border-white/15 text-center sm:text-left">
+            <div>
+              <p class="font-display text-3xl sm:text-4xl text-lilac tracking-wide">3+ AÑOS</p>
+              <p class="text-xs sm:text-sm text-white/70 mt-1">Formación Integral ¡Supérate!</p>
+            </div>
+            <div class="border-l border-white/15 pl-4 sm:pl-6">
+              <p class="font-display text-3xl sm:text-4xl text-white tracking-wide">MO-211</p>
+              <p class="text-xs sm:text-sm text-white/70 mt-1">Microsoft Excel Expert</p>
+            </div>
+            <div class="border-l border-white/15 pl-4 sm:pl-6">
+              <p class="font-display text-3xl sm:text-4xl text-lilac tracking-wide">2026</p>
+              <p class="text-xs sm:text-sm text-white/70 mt-1">Graduación Senior</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subtle Editorial Divider Ribbon -->
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="h-1.5 w-full rounded-full lilac-ribbon opacity-60"></div>
+    </div>
+
+    <!-- ==================== 3. MY JOURNEY (MAGAZINE TIMELINE CARDS) ==================== -->
+    <section id="trayecto" class="py-20 sm:py-24 px-5 sm:px-8 bg-white">
+      <div class="max-w-6xl mx-auto">
+        <!-- Giant Condensed Title + Overlapping Script -->
+        <div class="text-center mb-16">
+          <div class="editorial-header-wrap">
+            <h2 class="font-display text-5xl sm:text-7xl uppercase tracking-tight text-amethyst">
+              TRAYECTORIA
+            </h2>
+            <span class="editorial-script-overlay text-3xl sm:text-5xl text-lilac -mt-3 sm:-mt-5">
+              Profesional
+            </span>
+          </div>
+          <p class="text-sm sm:text-base text-editorialDark/70 max-w-xl mx-auto mt-4">
+            Tres años de evolución académica, liderazgo y proyectos de impacto desde 10.º hasta 12.º grado.
+          </p>
+        </div>
+
+        <!-- 3 Horizontal Editorial Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+          <!-- 2024 Freshman -->
+          <article class="editorial-card bg-white border border-lilacTint rounded-3xl p-8 relative overflow-hidden flex flex-col justify-between">
+            <span class="pointer-events-none absolute -top-4 -right-2 font-display text-8xl text-lilacSoft select-none">
+              2024
+            </span>
+            <div class="relative z-10">
+              <span class="inline-block px-3.5 py-1 rounded-full bg-lilacSoft text-amethyst text-xs font-bold uppercase tracking-wider mb-4">
+                2024 · 10.º Grado
+              </span>
+              <h3 class="font-display text-3xl uppercase text-amethyst tracking-wide mb-3">
+                Freshman
+              </h3>
+              <p class="text-editorialDark/75 text-sm sm:text-base leading-relaxed">
+                Desarrollé mis primeros proyectos digitales aplicando principios de diseño <strong class="text-amethyst">UX/UI</strong> centrado en el usuario y participé activamente en el <strong class="text-amethyst">Digital Talent Hackathon</strong>.
+              </p>
+            </div>
+            <div class="relative z-10 mt-8 pt-4 border-t border-lilacSoft flex items-center justify-between text-xs font-bold text-lilac uppercase tracking-wider">
+              <span>UX/UI & Hackathon</span>
+              <span>01</span>
+            </div>
+          </article>
+
+          <!-- 2025 Junior -->
+          <article class="editorial-card bg-lilacSoft/45 border border-lilac/40 rounded-3xl p-8 relative overflow-hidden flex flex-col justify-between">
+            <span class="pointer-events-none absolute -top-4 -right-2 font-display text-8xl text-white select-none">
+              2025
+            </span>
+            <div class="relative z-10">
+              <span class="inline-block px-3.5 py-1 rounded-full bg-amethyst text-white text-xs font-bold uppercase tracking-wider mb-4">
+                2025 · 11.º Grado
+              </span>
+              <h3 class="font-display text-3xl uppercase text-amethyst tracking-wide mb-3">
+                Junior
+              </h3>
+              <p class="text-editorialDark/75 text-sm sm:text-base leading-relaxed">
+                Fortalecí mis habilidades de oratoria y comunicación ejecutiva al representar a mi equipo en la <strong class="text-amethyst">Expo de Logros</strong>, defendiendo nuestro proyecto íntegramente en <strong class="text-amethyst">inglés</strong>.
+              </p>
+            </div>
+            <div class="relative z-10 mt-8 pt-4 border-t border-lilacTint flex items-center justify-between text-xs font-bold text-amethyst uppercase tracking-wider">
+              <span>Expo de Logros (EN)</span>
+              <span>02</span>
+            </div>
+          </article>
+
+          <!-- 2026 Senior -->
+          <article class="editorial-card bg-white border border-lilacTint rounded-3xl p-8 relative overflow-hidden flex flex-col justify-between">
+            <span class="pointer-events-none absolute -top-4 -right-2 font-display text-8xl text-lilacSoft select-none">
+              2026
+            </span>
+            <div class="relative z-10">
+              <span class="inline-block px-3.5 py-1 rounded-full bg-lilacSoft text-amethyst text-xs font-bold uppercase tracking-wider mb-4">
+                2026 · 12.º Grado
+              </span>
+              <h3 class="font-display text-3xl uppercase text-amethyst tracking-wide mb-3">
+                Senior
+              </h3>
+              <p class="text-editorialDark/75 text-sm sm:text-base leading-relaxed">
+                Participé en <strong class="text-amethyst">Expo Tech</strong> integrando tecnología con impacto social y consolidé mis competencias de <strong class="text-amethyst">empleabilidad y etiqueta profesional</strong>.
+              </p>
+            </div>
+            <div class="relative z-10 mt-8 pt-4 border-t border-lilacSoft flex items-center justify-between text-xs font-bold text-lilac uppercase tracking-wider">
+              <span>Expo Tech & Empleabilidad</span>
+              <span>03</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. SKILLS & NICHES (SYMMETRICAL EDITORIAL LAYOUT) ==================== -->
+    <section id="habilidades" class="py-20 sm:py-24 px-5 sm:px-8 bg-gradient-to-b from-white via-lilacSoft/50 to-white">
+      <div class="max-w-5xl mx-auto">
+        <!-- Header -->
+        <div class="text-center mb-14">
+          <div class="editorial-header-wrap">
+            <h2 class="font-display text-5xl sm:text-7xl uppercase tracking-tight text-amethyst">
+              HABILIDADES
+            </h2>
+            <span class="editorial-script-overlay text-3xl sm:text-5xl text-lilac -mt-3 sm:-mt-5">
+              Técnicas & Blandas
+            </span>
+          </div>
+          <p class="text-sm sm:text-base text-editorialDark/70 max-w-lg mx-auto mt-4">
+            Equilibrio entre herramientas digitales de productividad y competencias humanas esenciales para la atención al cliente.
+          </p>
+        </div>
+
+        <!-- 2-Column Balanced Showcase (Left: Habilidades Técnicas without icons · Right: Habilidades Blandas without icons) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 items-start">
+          <!-- Left Column: Habilidades Técnicas (No icons/logos as requested) -->
+          <div class="space-y-4">
+            <p class="text-xs font-bold uppercase tracking-[0.18em] text-lilac text-center md:text-left mb-2">
+              Habilidades técnicas
+            </p>
+
+            <!-- Pill 1 -->
+            <div class="niche-pill bg-white border border-lilacTint rounded-2xl p-5 shadow-sm cursor-default">
+              <h3 class="font-bold text-sm uppercase tracking-wider">Microsoft 365</h3>
+              <p class="text-xs opacity-75 mt-1">Excel, Word, Teams & Outlook</p>
+            </div>
+
+            <!-- Pill 2 -->
+            <div class="niche-pill bg-white border border-lilacTint rounded-2xl p-5 shadow-sm cursor-default">
+              <h3 class="font-bold text-sm uppercase tracking-wider">Análisis de Datos</h3>
+              <p class="text-xs opacity-75 mt-1">Power BI, DAX & Reportes</p>
+            </div>
+
+            <!-- Pill 3 -->
+            <div class="niche-pill bg-white border border-lilacTint rounded-2xl p-5 shadow-sm cursor-default">
+              <h3 class="font-bold text-sm uppercase tracking-wider">Diseño en Canva</h3>
+              <p class="text-xs opacity-75 mt-1">Presentaciones & Contenido Visual</p>
+            </div>
+          </div>
+
+          <!-- Right Column: Habilidades Blandas (Clean & balanced without icons) -->
+          <div class="space-y-4">
+            <p class="text-xs font-bold uppercase tracking-[0.18em] text-lilac text-center md:text-left mb-2">
+              Habilidades Blandas
+            </p>
+
+            <!-- Pill 4 -->
+            <div class="niche-pill niche-pill-right bg-white border border-lilacTint rounded-2xl p-5 shadow-sm cursor-default">
+              <h3 class="font-bold text-sm uppercase tracking-wider">Atención al Cliente</h3>
+              <p class="text-xs opacity-75 mt-1">Empatía, escucha activa y solución</p>
+            </div>
+
+            <!-- Pill 5 -->
+            <div class="niche-pill niche-pill-right bg-white border border-lilacTint rounded-2xl p-5 shadow-sm cursor-default">
+              <h3 class="font-bold text-sm uppercase tracking-wider">Hablar en Público</h3>
+              <p class="text-xs opacity-75 mt-1">Presentaciones claras en ES / EN</p>
+            </div>
+
+            <!-- Pill 6 -->
+            <div class="niche-pill niche-pill-right bg-white border border-lilacTint rounded-2xl p-5 shadow-sm cursor-default">
+              <h3 class="font-bold text-sm uppercase tracking-wider">Trabajo en Equipo</h3>
+              <p class="text-xs opacity-75 mt-1">Liderazgo y responsabilidad</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. PROYECTOS Y CREDENCIALES ==================== -->
+    <section id="credenciales" class="py-20 px-5 sm:px-8 bg-white">
+      <div class="max-w-5xl mx-auto">
+        <div class="text-center mb-14">
+          <div class="editorial-header-wrap">
+            <h2 class="font-display text-5xl sm:text-7xl uppercase tracking-tight text-amethyst">
+              PROYECTOS
+            </h2>
+            <span class="editorial-script-overlay text-3xl sm:text-5xl text-lilac -mt-3 sm:-mt-5">
+              & Credenciales
+            </span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+          <!-- Card 1: Microsoft Excel Expert (MO-211) -->
+          <div class="editorial-card bg-gradient-to-br from-amethyst to-[#26153C] text-white rounded-[2rem] p-8 sm:p-10 flex flex-col justify-between relative overflow-hidden">
+            <div class="pointer-events-none absolute -right-12 -top-12 w-48 h-48 rounded-full border border-lilac/30"></div>
+            <div class="pointer-events-none absolute -right-6 -top-6 w-36 h-36 rounded-full border border-lilac/20"></div>
+
+            <div>
+              <span class="inline-block px-3.5 py-1 rounded-full bg-white/10 text-lilac text-xs font-bold uppercase tracking-widest mb-6">
+                Certificación Oficial
+              </span>
+
+              <!-- Luxury Seal Icon -->
+              <div class="w-16 h-16 rounded-2xl bg-lilac text-white flex items-center justify-center shadow-lg shadow-lilac/30 mb-6">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/>
+                </svg>
+              </div>
+
+              <h3 class="font-display text-3xl sm:text-4xl uppercase tracking-wide text-white mb-2">
+                Microsoft Excel Expert
+              </h3>
+              <p class="font-serifItalic text-xl text-lilac mb-4">Código MO-211 · Microsoft 2026</p>
+              <p class="text-sm text-white/80 leading-relaxed">
+                Dominio avanzado de hojas de cálculo, gestión de datos, automatización de reportes y análisis estructurado para entornos corporativos.
+              </p>
+            </div>
+
+            <div class="mt-8 pt-5 border-t border-white/15 flex items-center justify-between">
+              <span class="text-xs uppercase tracking-widest text-white/60">Credencial Verificada</span>
+              <a href="#contacto" class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider bg-white text-amethyst hover:bg-lilac hover:text-white px-4 py-2 rounded-full transition-colors">
+                Ver Credencial ↗
+              </a>
+            </div>
+          </div>
+
+          <!-- Card 2: TOEIC – English Certification -->
+          <div class="editorial-card bg-gradient-to-br from-amethyst to-[#26153C] text-white rounded-[2rem] p-8 sm:p-10 flex flex-col justify-between relative overflow-hidden">
+            <div class="pointer-events-none absolute -right-12 -top-12 w-48 h-48 rounded-full border border-lilac/30"></div>
+            <div class="pointer-events-none absolute -right-6 -top-6 w-36 h-36 rounded-full border border-lilac/20"></div>
+
+            <div>
+              <span class="inline-block px-3.5 py-1 rounded-full bg-white/10 text-lilac text-xs font-bold uppercase tracking-widest mb-6">
+                Certificación Oficial
+              </span>
+
+              <!-- Luxury Seal Icon -->
+              <div class="w-16 h-16 rounded-2xl bg-lilac text-white flex items-center justify-center shadow-lg shadow-lilac/30 mb-6">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"/>
+                </svg>
+              </div>
+
+              <h3 class="font-display text-3xl sm:text-4xl uppercase tracking-wide text-white mb-2">
+                TOEIC – English Certification
+              </h3>
+              <p class="font-serifItalic text-xl text-lilac mb-4">International English Proficiency</p>
+              <p class="text-sm text-white/80 leading-relaxed">
+                Certificación internacional que acredita competencias de comprensión auditiva, lectura y comunicación efectiva en inglés para entornos profesionales globales.
+              </p>
+            </div>
+
+            <div class="mt-8 pt-5 border-t border-white/15 flex items-center justify-between">
+              <span class="text-xs uppercase tracking-widest text-white/60">Credencial Verificada</span>
+              <a href="#contacto" class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider bg-white text-amethyst hover:bg-lilac hover:text-white px-4 py-2 rounded-full transition-colors">
+                Ver Credencial ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. EDITORIAL CONNECT FOOTER BANNER ==================== -->
+    <section id="contacto" class="pt-8 pb-12 px-4 sm:px-8">
+      <div class="max-w-5xl mx-auto rounded-[2.5rem] bg-gradient-to-b from-lilacSoft via-lilacTint/80 to-lilac/25 border border-lilacTint p-10 sm:p-16 text-center relative overflow-hidden">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-white text-amethyst text-xs font-bold uppercase tracking-[0.18em] shadow-sm mb-6">
+          Disponible para Oportunidades
+        </span>
+
+        <!-- Giant Display Header -->
+        <div class="editorial-header-wrap mb-10">
+          <h2 class="font-display text-5xl sm:text-7xl md:text-8xl uppercase tracking-tight text-amethyst">
+            CONECTEMOS
+          </h2>
+          <span class="editorial-script-overlay text-3xl sm:text-5xl text-lilac -mt-3 sm:-mt-5">
+            Ahora
+          </span>
+        </div>
+
+        <!-- Action Pills: LinkedIn & Email sorianny999@gmail.com -->
+        <div class="flex flex-wrap items-center justify-center gap-4 mb-12">
+          <a href="https://www.linkedin.com" target="_blank" rel="noopener" class="bg-amethyst hover:bg-lilac text-white font-semibold text-sm px-7 py-3.5 rounded-full shadow-lg shadow-amethyst/20 transition-all hover:-translate-y-0.5 inline-flex items-center gap-2">
+            <span>LinkedIn</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+
+          <div class="inline-flex items-center bg-white border border-amethyst/25 rounded-full p-1 pl-5 shadow-sm">
+            <a href="mailto:sorianny999@gmail.com" class="text-amethyst hover:text-lilac font-semibold text-sm flex items-center gap-2 pr-3 transition-colors">
+              <svg class="w-4 h-4 text-lilac shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              <span>sorianny999@gmail.com</span>
+            </a>
+            <button type="button" onclick="copiarCorreo()" class="bg-lilacSoft hover:bg-lilac text-amethyst hover:text-white text-xs font-bold uppercase tracking-wider px-3.5 py-2 rounded-full transition-colors">
+              Copiar
+            </button>
+          </div>
+        </div>
+
+        <!-- Minimalist Footer with Subtle Flight Line & Airplane Accent -->
+        <footer class="pt-7 border-t border-amethyst/15 text-center relative">
+          <div class="flex items-center justify-center gap-2.5 mb-2 text-lilac/70" aria-hidden="true">
+            <span class="w-12 border-t border-dashed border-lilac/50"></span>
+            <svg class="w-3.5 h-3.5 text-amethyst/70" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 00-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/>
+            </svg>
+            <span class="w-12 border-t border-dashed border-lilac/50"></span>
+          </div>
+          <p class="font-serifItalic text-2xl text-amethyst font-bold tracking-wide">Orianny Sánchez</p>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Copy Confirmation Toast -->
+  <div id="toast" class="fixed bottom-6 right-6 z-50 bg-editorialDark text-white text-xs font-semibold px-5 py-3 rounded-full shadow-xl border border-lilac/40 opacity-0 translate-y-4 pointer-events-none flex items-center gap-2">
+    <span class="w-2 h-2 rounded-full bg-lilac"></span>
+    <span>¡Correo copiado al portapapeles!</span>
+  </div>
+
+  <script>
+    // Mobile Menu Toggle
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Close mobile menu when clicking a link
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // Copy email helper using execCommand for iframe compatibility
+    function copiarCorreo() {
+      const email = 'sorianny999@gmail.com';
+      const tempInput = document.createElement('input');
+      tempInput.value = email;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempInput);
+
+      const toast = document.getElementById('toast');
+      toast.classList.remove('opacity-0', 'translate-y-4');
+      setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-4');
+      }, 2600);
+    }
+  </script>
+</body>
+</html>
